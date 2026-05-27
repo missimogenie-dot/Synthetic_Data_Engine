@@ -114,7 +114,7 @@ The report is written to `report.html`.
   title        = {Synthetic Data Engine: Game-Based Multi-Agent Behaviour Generation},
   author       = {Immie Kennedy},
   year         = {2026},
-  url          = {https://github.com/your-org/synthetic-data-engine},
+  url          = {https://github.com/missimogenie-dot/Synthetic_Data_Engine},
   note         = {Game Master mediated multi-agent scenarios for behavioural training data and model comparison}
 }
 ```
